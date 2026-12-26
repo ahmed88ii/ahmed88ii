@@ -10,10 +10,6 @@ I work where hardware meets software. I build and test robot navigation, manipul
 
 **RESOL · Working Student, Automation and Laboratory R&D**
 
-![Illustration of a fictional flow test bench with sensors, a control cabinet, and an operator screen](media/flow-test-bench.webp)
-
-*Illustration of a fictional laboratory setup.*
-
 - **PLC and HMI:** Develop Structured Text logic and operator controls for manual and automatic operation. Trace the response from flow setpoint to valve command and measured flow.
 - **Sensors:** Integrate IO-Link reference sensors, map and scale process data, and troubleshoot communication and measurement issues.
 - **Process data:** Read PLC values via OPC UA and compare sensor, PLC, and dashboard readings.
