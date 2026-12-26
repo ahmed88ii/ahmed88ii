@@ -1,32 +1,29 @@
-<h1 align="center">Ahmed Abdelkader</h1>
+# Ahmed Abdelkader
 
-<p align="center"><strong>Robotics &amp; Automation Engineer</strong></p>
+**Robotics Engineer · ROS 2 and industrial automation**
 
-<p align="center">
-  <a href="https://ahmedabdelkader.de/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/ahmed-abdelkader-111b0a233/">LinkedIn</a>
-</p>
+I work where hardware meets software. I build and test robot navigation, manipulation, and perception systems, and work with the PLCs and sensors behind industrial automation. Open to robotics roles anywhere in Germany.
 
-I build and test systems that connect software, sensors, and hardware. My work includes ROS 2 navigation and manipulation, LiDAR perception, and PLC-based industrial test rigs.
+[Portfolio](https://ahmedabdelkader.de/) · [LinkedIn](https://www.linkedin.com/in/ahmed-abdelkader-111b0a233/)
 
-<p align="center">
-  <a href="https://github.com/ahmed88ii/turtlebot3-lab-navigation#gazebo-simulation">
-    <img src="media/turtlebot3.gif" width="640" alt="TurtleBot3 driving past obstacles during a lab navigation test">
-  </a><br>
-  <sub>TurtleBot3 Waffle Pi during a lab test at Ruhr University Bochum</sub>
-</p>
+## Selected projects
 
-## Selected work
+### TurtleBot3 Lab Navigation
 
-| Project | What I worked on |
+I ran a four-waypoint task on a physical TurtleBot3 Waffle Pi using Nav2 and a Cartographer map. The original lab experiment completed **6 of 7 missions** and reached **24 of 25 waypoints**. The published C++ node is a reimplementation. It passes a ROS 2 Humble build and a mock Nav2 test. Hardware validation of that node is pending.
+
+<a href="https://ahmedabdelkader.de/project.html?id=turtlebot3-navigation"><img src="media/turtlebot3.gif" width="540" alt="TurtleBot3 Waffle Pi driving around obstacles in the lab"></a>
+
+[Source and setup](https://github.com/ahmed88ii/turtlebot3-lab-navigation) · [Lab results and videos](https://ahmedabdelkader.de/project.html?id=turtlebot3-navigation) · [CI checks](https://github.com/ahmed88ii/turtlebot3-lab-navigation/actions/workflows/ros-check.yml)
+
+| Project | What I built or tested |
 | --- | --- |
-| [TurtleBot3 Lab Navigation](https://github.com/ahmed88ii/turtlebot3-lab-navigation) | Took a four-waypoint navigation task from Gazebo to a real robot using ROS 2, Nav2, and C++. |
-| [TurtleBot3 Pick and Place](https://github.com/ahmed88ii/turtlebot3-pick-and-place) | Used Python and MoveIt 2 to move a cube between three tables in Gazebo. |
-| [LiDAR Object Detection](https://ahmedabdelkader.de/project?id=lidar-object-detection) | Worked in a team of three on a Livox-to-YOLOv4 pipeline for vehicle and pedestrian detection. |
-| [Text-Guided Grasping with Kinova](https://ahmedabdelkader.de/project?id=kinova-text-guided-grasping) | Developing a workflow for identifying and retrieving construction part boxes from a text request. |
+| [TurtleBot3 Pick and Place](https://github.com/ahmed88ii/turtlebot3-pick-and-place) | Simulated three-table cube transfer with MoveIt 2, Gazebo and an OpenMANIPULATOR-X arm. |
+| [LiDAR Object Detection](https://ahmedabdelkader.de/project.html?id=lidar-object-detection) | Three-person project using MATLAB YOLOv4 on bird's-eye-view Livox images. Thesis AP was **0.496** for cars and **0.250** for pedestrians. |
+| [Text-Guided Grasping with Kinova](https://ahmedabdelkader.de/project.html?id=kinova-text-guided-grasping) | Hand-eye calibration and text-guided box detection. Grasp planning in MoveIt 2 is in progress. |
 
-## Tools I use
+## Engineering tools
 
-- **Robotics** · ROS 2, Nav2, MoveIt 2, Gazebo, RViz
-- **Automation** · PLCnext, HMI, Structured Text, IO-Link, OPC UA
-- **Programming and data** · C++, Python, MATLAB, Git, Grafana
+- **Robotics:** ROS 2, Nav2, MoveIt 2, Gazebo, RViz, LiDAR
+- **Industrial automation:** PLCnext, HMI, Structured Text, IO-Link, OPC UA
+- **Programming and data:** C++, Python, MATLAB, Git, Grafana
