@@ -8,9 +8,16 @@ I work where hardware meets software. I build and test robot navigation, manipul
 
 ## Industry experience
 
-I work at RESOL as a working student in automation and laboratory R&D. I develop PLC and HMI functions, integrate IO-Link sensors, and trace process readings through OPC UA and monitoring dashboards. At KERFA, I supported PLC logic, drive setup, and technical documentation.
+**RESOL · Working Student, Automation and Laboratory R&D**
 
-[Full experience on my portfolio](https://ahmedabdelkader.de/#experience)
+- **PLC and HMI:** Develop Structured Text logic and operator controls for manual and automatic operation. Trace the response from flow setpoint to valve command and measured flow.
+- **Sensors:** Integrate IO-Link reference sensors, map and scale process data, and troubleshoot communication and measurement issues.
+- **Process data:** Read PLC values via OPC UA and compare sensor, PLC, and dashboard readings.
+- **Fault detection:** Simulate noisy, frozen, and drifting readings. Prepare labelled data and train a random forest in Python.
+
+At KERFA, I supported PLC logic, drive setup, and technical documentation.
+
+[RESOL experience on my portfolio](https://ahmedabdelkader.de/#resol)
 
 ## Selected projects
 
