@@ -6,6 +6,12 @@ I work where hardware meets software. I build and test robot navigation, manipul
 
 [Portfolio](https://ahmedabdelkader.de/) · [LinkedIn](https://www.linkedin.com/in/ahmed-abdelkader-111b0a233/)
 
+## Industry experience
+
+I work at RESOL as a working student in automation and laboratory R&D. I develop PLC and HMI functions, integrate IO-Link sensors, and trace process readings through OPC UA and monitoring dashboards. At KERFA, I supported PLC logic, drive setup, and technical documentation.
+
+[Full experience on my portfolio](https://ahmedabdelkader.de/#experience)
+
 ## Selected projects
 
 ### TurtleBot3 Lab Navigation
