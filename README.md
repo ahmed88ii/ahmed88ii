@@ -23,7 +23,7 @@ At KERFA, I supported PLC logic, drive setup, and technical documentation.
 
 ### TurtleBot3 Lab Navigation
 
-I ran a four-waypoint task on a physical TurtleBot3 Waffle Pi using Nav2 and a Cartographer map. The lab runs completed **6 of 7 missions** and reached **24 of 25 waypoints**. The GitHub package passes a ROS 2 Humble build and a waypoint test with a mock Nav2 server.
+I ran a four-waypoint task on a physical TurtleBot3 Waffle Pi using Nav2 and a Cartographer map. The lab runs completed **6 of 7 missions** and reached **24 of 25 waypoints**. The repository contains the C++ node used in the lab runs, now organised into separate files. CI builds it on ROS 2 Humble and tests waypoint sequencing with a mock Nav2 server.
 
 <a href="https://ahmedabdelkader.de/project.html?id=turtlebot3-navigation"><img src="media/turtlebot3.gif" width="540" alt="TurtleBot3 Waffle Pi driving around obstacles in the lab"></a>
 
